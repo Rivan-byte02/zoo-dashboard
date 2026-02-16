@@ -1,0 +1,10 @@
+<svg width="420" height="84" viewBox="0 0 420 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="420" height="84" rx="18" fill="#F8FAFC"/>
+  <g transform="translate(12,8)">
+    <rect x="0" y="0" width="68" height="68" rx="16" fill="#0F172A"/>
+    <path d="M35 12C23 13.4 14 23.3 14 35.4V36.9C22.6 36.2 28.4 32.1 32.3 25.5C30.5 33 26.8 39.9 21.1 45C24.4 48.1 28.7 50 33.6 50C44.3 50 53 41.3 53 30.6C53 20.1 45.1 11.7 35 12Z" fill="#22C55E"/>
+    <path d="M30.7 23.8C34.8 19.5 40.2 17 46.8 16.7" stroke="#DCFCE7" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="95" y="39" font-family="'DM Sans', Arial, sans-serif" font-size="24" font-weight="700" fill="#0F172A">WIT Leisure Park</text>
+  <text x="95" y="60" font-family="'DM Sans', Arial, sans-serif" font-size="14" font-weight="500" fill="#475569">Zoo Management Dashboard</text>
+</svg>
